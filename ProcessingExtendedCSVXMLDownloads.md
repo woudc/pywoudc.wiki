@@ -45,7 +45,6 @@ Perl
 use strict;
 use warnings;
 use XML::LibXML;
-use Data::Dumper;
 
 if ($#ARGV + 1 < 1) {
     die "Usage: $0 <woudc_xml>\n";
