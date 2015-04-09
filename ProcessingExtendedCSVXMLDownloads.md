@@ -33,7 +33,6 @@ end
 xmlfile = File.new(ARGV[0])
 xmldoc = Document.new(xmlfile)
 
-# This will output all the movie titles.
 xmldoc.elements.each("//woudc:extended_csv"){
     |e| ecsv_string = e.text
     # process Extended CSV
